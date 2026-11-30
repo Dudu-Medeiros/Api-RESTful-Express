@@ -1,0 +1,40 @@
+{
+  "name": "api-restful-express",
+  "version": "1.0.0",
+  "description": "Projeto prático para treinar habilidades de Typescript, Express e MongoDB no desenvolvimento de uma Api RESTful.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/app.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dudu-Medeiros/Api-RESTful-Express.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dudu-Medeiros/Api-RESTful-Express/issues"
+  },
+  "homepage": "https://github.com/Dudu-Medeiros/Api-RESTful-Express#readme",
+  "dependencies": {
+    "@types/config": "^3.3.5",
+    "@types/express": "^5.0.6",
+    "@types/mongoose": "^5.11.96",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^26.6.11",
+    "config": "^5.0.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.13.1",
+    "morgan": "^1.12.1",
+    "typescript": "^7.0.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

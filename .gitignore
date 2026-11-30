@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (senhas e chaves)
+.env
+
+# Arquivos de build/compilação
+dist/
+build/
+
+# Logs e arquivos do sistema
+npm-debug.log*
+.DS_Store
