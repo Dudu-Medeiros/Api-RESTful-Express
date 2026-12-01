@@ -14,12 +14,17 @@ import db from "../config/db.js"
 
 // Routes
 import router from "../config/router.js"
-app.use("/api/", router)
 
 // Logger
 import Logger from "../config/logger.js";
 
+// Middlewares
+import morganMiddleware from "./middleware/morganMiddleware.js";
 
+
+app.use("/api/", router)
+
+app.use(morganMiddleware)
 
 // app port
 const port = config.get<number>("port")
