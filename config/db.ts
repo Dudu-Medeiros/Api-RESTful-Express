@@ -1,17 +1,21 @@
 import mongoose from "mongoose"
 import config from "config"
 
+// Logger
+import Logger from "./logger.js"
+
 async function connect() {
     const dbUri = config.get<string>("dbUri")
 
     try {
 
         await mongoose.connect(dbUri)
-        console.log("Conectou ao banco de dados!")
+        Logger.info("Conectou ao banco de dados!")
 
     } catch(e) {
-        console.log("Não foi possível conectar!")
-        console.log(`Erro: ${e}`)
+        Logger.info("Não foi possível conectar!")
+        Logger.info(`Erro: ${e}`)
+        process.exit(1)
     }
 }
 

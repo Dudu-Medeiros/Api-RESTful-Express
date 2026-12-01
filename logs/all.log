@@ -1,0 +1,19 @@
+2026-12-01 09:41:44:4144 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:42:21:4221 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:43:36:4336 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:43:36:4336 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:43:43:4343 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:43:43:4343 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:01:441 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:44:01:441 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:06:446 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:44:06:446 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:16:4416 - [32minfo[39m - [32mNão foi possível conectar![39m
+2026-12-01 09:44:16:4416 - [32minfo[39m - [32mErro: Error: querySrv ENOTFOUND _mongodb._tcp.cluster0.tuwu.mongodb.net[39m
+2026-12-01 09:44:16:4416 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:27:4427 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:44:27:4427 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:46:4446 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:44:46:4446 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m
+2026-12-01 09:44:48:4448 - [32minfo[39m - [32mConectou ao banco de dados![39m
+2026-12-01 09:44:48:4448 - [32minfo[39m - [32mAplicação está funcionando na porta: 3000[39m

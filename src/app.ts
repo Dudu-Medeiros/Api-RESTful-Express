@@ -14,8 +14,12 @@ import db from "../config/db.js"
 
 // Routes
 import router from "../config/router.js"
-
 app.use("/api/", router)
+
+// Logger
+import Logger from "../config/logger.js";
+
+
 
 // app port
 const port = config.get<number>("port")
@@ -24,6 +28,6 @@ app.listen(3000, async() => {
 
     await db()
 
-    console.log(`Aplicação está funcionando na porta: ${port}`)
+    Logger.info(`Aplicação está funcionando na porta: ${port}`)
 })
 
