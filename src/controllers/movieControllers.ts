@@ -15,3 +15,17 @@ export async function creatMovie(req: Request, res: Response) {
         Logger.error(`Erro no sistema: ${error.message}`)
     }
 }
+
+export async function findMovieById(req: Request, res: Response) {
+    try {
+        const id = req.params.id
+        const movie = await MovieModel.findById(id)
+
+        if(!movie) {
+            return res.status(404).json({error: "O filme não existe"})
+        }
+        
+    } catch (e: any) {
+        Logger.error(`Erro no sistema: ${e.message}`)
+    } 
+}
