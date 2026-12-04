@@ -1,5 +1,5 @@
 import {Router, Request, Response} from "express"
-import { creatMovie, findMovieById, getAllMovies, removeMovie } from "./controllers/movieControllers.js";
+import { createMovie, findMovieById, getAllMovies, removeMovie, updateMovie } from "./controllers/movieControllers.js";
 
 // Validations
 import { validate } from "./middleware/handleValidation.js"; 
@@ -10,7 +10,8 @@ const router = Router()
 export default router.get("/test", (req: Request, res: Response) => {
     res.status(200).send("API Working!");
 })
-.post("/Movie", movieCreateValidation, validate, creatMovie)
-.get("/Movie/:id", findMovieById)
+.post("/movie", movieCreateValidation(), validate, createMovie)
+.get("/movie/:id", findMovieById)
 .get("/movie", getAllMovies)
 .delete("/movie/:id", removeMovie)
+.patch("/movie/:id", movieCreateValidation(), validate, updateMovie)
