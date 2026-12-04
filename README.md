@@ -25,15 +25,15 @@ O projeto tem como objetivo disponibilizar operações para gerenciamento de fil
 - [x] Gerenciamento de variáveis de ambiente.
 - [x] Configuração do Winston.
 - [x] Configuração do Morgan.
-- [ ] Criação do Model de filmes.
-- [ ] Implementação do Controller.
-- [ ] Cadastro de filmes.
-- [ ] Validação de dados.
-- [ ] Tratamento centralizado de erros.
-- [ ] Consulta de filmes por ID.
-- [ ] Listagem de filmes.
-- [ ] Remoção de filmes.
-- [ ] Atualização de filmes.
+- [x] Criação do Model de filmes.
+- [x] Implementação do Controller.
+- [x] Cadastro de filmes.
+- [x] Validação de dados.
+- [x] Tratamento centralizado de erros.
+- [x] Consulta de filmes por ID.
+- [x] Listagem de filmes.
+- [x] Remoção de filmes.
+- [x] Atualização de filmes.
 
 ## 📁 Estrutura do projeto
 
