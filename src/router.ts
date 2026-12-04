@@ -1,5 +1,5 @@
 import {Router, Request, Response} from "express"
-import { creatMovie, findMovieById } from "./controllers/movieControllers.js";
+import { creatMovie, findMovieById, getAllMovies } from "./controllers/movieControllers.js";
 
 // Validations
 import { validate } from "./middleware/handleValidation.js"; 
@@ -12,3 +12,4 @@ export default router.get("/test", (req: Request, res: Response) => {
 })
 .post("/Movie", movieCreateValidation, validate, creatMovie)
 .get("/Movie/:id", findMovieById)
+.get("/movie", getAllMovies)
